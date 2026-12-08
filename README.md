@@ -20,7 +20,7 @@ All add-ons stack on one link. Ask for it in one sentence and Roo builds the who
 
 https://github.com/user-attachments/assets/3d225b35-2f69-4ed1-b04e-b40c933816db
 
-*Watch the 49-second demo at [roo.bz/mcp](https://www.roo.bz/mcp/).*
+*Setup steps and more at [roo.bz/mcp](https://www.roo.bz/mcp/).*
 
 ## Try asking
 
