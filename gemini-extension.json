@@ -1,0 +1,10 @@
+{
+  "name": "roo",
+  "version": "0.1.2",
+  "description": "Inviting links on your own domain, set up by your AI. Switch destination on a date or after N clicks, and fire a webhook to Make or your CRM on every click.",
+  "mcpServers": {
+    "roo": {
+      "httpUrl": "https://mcp.roo.bz/mcp"
+    }
+  }
+}

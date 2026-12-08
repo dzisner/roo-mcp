@@ -11,7 +11,7 @@ An MCP server that lets any MCP-capable AI client (Claude Desktop, Claude Code, 
 If you're on **Claude Code** (the CLI), skip the manual config and install as a plugin — it bundles both the MCP server and a companion skill in one step:
 
 ```bash
-claude plugin add https://github.com/roo-bz/roo-mcp.git
+claude plugin add https://github.com/dzisner/roo-mcp.git
 ```
 
 Then set your API key as a persistent env var (once per machine):
@@ -146,7 +146,7 @@ Expected: a short summary of the account (email, plan, next billing date, add-on
 Useful if you want to hack on the server or npm is unavailable.
 
 ```bash
-git clone https://github.com/roo-bz/roo-mcp.git
+git clone https://github.com/dzisner/roo-mcp.git
 cd roo-mcp
 npm install
 npm run build
