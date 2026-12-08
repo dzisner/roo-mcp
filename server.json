@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "bz.roo/shortlinks",
+  "title": "Roo Smart Shortlinks",
+  "description": "Inviting links your AI sets up: branded, scheduled and click-count redirects, click webhooks.",
+  "version": "0.1.2",
+  "websiteUrl": "https://www.roo.bz/mcp/",
+  "repository": {
+    "url": "https://github.com/dzisner/roo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.roo.bz/mcp"
+    }
+  ]
+}
