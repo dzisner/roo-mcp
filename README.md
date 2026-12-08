@@ -16,7 +16,9 @@ An Inviting Link sits on your own domain and its name says what opens: `go.mysit
 
 All add-ons stack on one link. Ask for it in one sentence and Roo builds the whole thing.
 
-[![Watch the 49-second demo: Roo creating an Inviting Link inside Claude](https://www.roo.bz/media/mcp-demo-poster.jpg)](https://www.roo.bz/mcp/)
+
+
+https://github.com/user-attachments/assets/3d225b35-2f69-4ed1-b04e-b40c933816db
 
 *Watch the 49-second demo at [roo.bz/mcp](https://www.roo.bz/mcp/).*
 
